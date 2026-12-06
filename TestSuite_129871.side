@@ -1,0 +1,179 @@
+{
+  "id": "6ac375bf-b1d1-4c3a-9bc4-c3849be28c3c",
+  "version": "2.0",
+  "name": "TestSuite_129871",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "b0072bd5-3d5c-4c60-8bbf-c972916949c3",
+    "name": "UserStoryTest12",
+    "commands": [{
+      "id": "1d6be61c-084e-4efe-a654-f8c323a18abb",
+      "comment": "Abri a pagina inicial do site Papergames",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "60143441-8129-4981-8822-61c75c94e34b",
+      "comment": "Cliquei no jogo Batalha Naval",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Battleship']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "eaa683a0-d4f0-4c58-af50-10f7bbd82ab1",
+      "comment": "Cliquei no titulo das regras do jogo",
+      "command": "click",
+      "target": "css=.cms-content > h2:nth-child(2)",
+      "targets": [
+        ["css=.cms-content > h2:nth-child(2)", "css:finder"],
+        ["xpath=//h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'Rules of Battleship game online')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "0a60ab93-63c4-44ee-b048-cc06a9a0ccf1",
+    "name": "UserStoryTest8",
+    "commands": [{
+      "id": "3df8c007-3d59-4d23-b801-4ad375a8aeb3",
+      "comment": "Abri o site Papergames",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c90372b2-b1d7-4e1e-bd12-4de8b1ca8241",
+      "comment": "Cliquei em Battleship",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Battleship']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5c303eda-e004-41f1-bdf9-66eb221bb100",
+      "comment": "Cliquei em Jogar com um amigo",
+      "command": "click",
+      "target": "css=.w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "796f210a-edd4-46f1-a2d4-bb830b2e68f6",
+      "comment": "Cliquei no botao de copiar o link de convite",
+      "command": "click",
+      "target": "css=.fa-copy > path",
+      "targets": [
+        ["css=.fa-copy > path", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "d47c4edc-5db3-40d8-be42-5dddba33351e",
+    "name": "UserStoryTest10",
+    "commands": [{
+      "id": "0ba492e3-a981-4fed-9032-bf93602779d2",
+      "comment": "Abri o site Papergames",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "eab2756c-05b9-4773-b1b7-a21d8a980270",
+      "comment": "Cliquei em Battleship",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Battleship']", "xpath:img"],
+        ["xpath=//a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3578f1ac-623d-403f-876b-0e47bb4c58f8",
+      "comment": "Cliquei em Criar torneio",
+      "command": "click",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "af807bcd-e5bf-4591-b9ae-e6122e8f0b2c",
+      "comment": "Cliquei no campo de nome do torneio",
+      "command": "click",
+      "target": "id=tf-name",
+      "targets": [
+        ["id=tf-name", "id"],
+        ["css=#tf-name", "css:finder"],
+        ["xpath=//input[@id='tf-name']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "52815d53-cace-4bb7-8a5c-4866970ff329",
+      "comment": "Cliquei no botao de criar torneio",
+      "command": "click",
+      "target": "css=.btn-secondary",
+      "targets": [
+        ["css=.btn-secondary", "css:finder"],
+        ["xpath=(//button[@type='button'])[8]", "xpath:attributes"],
+        ["xpath=//aside/div[2]/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Create and share')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "ce4653e5-9178-47d7-b13a-7efd321747ad",
+    "name": "UserStoryTest4",
+    "commands": [{
+      "id": "c22771c7-5d15-4d22-b82e-4faf21e9e2c3",
+      "comment": "Abri o site Papergames",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e5739a33-76fa-4085-b280-7cddc7f0c49a",
+      "comment": "Cliquei em Battleship",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Battleship']", "xpath:img"],
+        ["xpath=//a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "795bf70a-fe5d-4129-8287-f125b170da3f",
+      "comment": "Cliquei em Jogar contra robo",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "15a07439-d42d-407e-8102-b0c5ae4326fb",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
