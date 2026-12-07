@@ -1,7 +1,8 @@
-
 package selenide129833.pages;
 
 import com.codeborne.selenide.Condition;
+import com.codeborne.selenide.ex.ElementNotFound;
+
 import java.time.Duration;
 
 import static com.codeborne.selenide.Selenide.*;
@@ -11,16 +12,22 @@ public class UserStory11Page {
     /** Abre a página inicial de Battleship. */
     public void openGame() {
         open("https://papergames.io/en/battleship");
+
+        $x("//h1[normalize-space()='Battleship Online']")
+                .shouldBe(Condition.visible, Duration.ofSeconds(20));
+
+        dismissCookieConsent();
     }
 
-    /** Rejeita o consentimento, caso a janela apareça. */
+    /** Rejeita os cookies, caso apareça a janela de consentimento. */
     public void dismissCookieConsent() {
-        executeJavaScript("""
-            const button = document.querySelector(
-                'button.fc-cta-do-not-consent'
-            );
-            if (button) button.click();
-            """);
+        try {
+            $("button.fc-cta-do-not-consent")
+                    .shouldBe(Condition.visible, Duration.ofSeconds(5))
+                    .click();
+        } catch (ElementNotFound e) {
+            // A janela não apareceu: continuar normalmente.
+        }
     }
 
     /** Acede à secção My tournaments. */
@@ -38,4 +45,5 @@ public class UserStory11Page {
                 .shouldBe(Condition.visible, Duration.ofSeconds(20));
     }
 }
+
 
