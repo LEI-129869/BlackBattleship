@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","18617","US10 - Iniciar criação de torneio","","2026-12-07","passed","2026-12-07","","iscteiul.ista.blackbattleship.selenide.tests.UserStory10Test","iscteiul.ista.blackbattleship.selenide.tests.UserStory10Test","shouldStartTournamentCreation"
+"","19763","US8 - Criar sala de partida com amigo","","2026-12-07","passed","2026-12-07","","iscteiul.ista.blackbattleship.selenide.tests.UserStory8Test","iscteiul.ista.blackbattleship.selenide.tests.UserStory8Test","shouldCreateFriendMatchRoom"
+"","11241","US12 - Verificar modos de jogo disponíveis no Battleship","","2026-12-07","passed","2026-12-07","","iscteiul.ista.blackbattleship.selenide.tests.UserStory12Test","iscteiul.ista.blackbattleship.selenide.tests.UserStory12Test","shouldDisplayGameModesInBattleship"
+"","20223","US4 - Abrir partida contra o robô antes do início","","2026-12-07","passed","2026-12-07","","iscteiul.ista.blackbattleship.selenide.tests.UserStory4Test","iscteiul.ista.blackbattleship.selenide.tests.UserStory4Test","shouldOpenRobotMatchBeforeStart"
